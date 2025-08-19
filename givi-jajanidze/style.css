@@ -1,0 +1,255 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.absolute {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 5;
+}
+
+.menu {
+  height: 1000px;
+  width: 500px;
+  position: relative;
+  overflow: hidden;
+}
+.menu-img {
+  height: 1000px;
+  width: 500px;
+  object-fit: contain;
+  position: absolute;
+  z-index: 1;
+}
+
+.img2,
+.ab2,
+.ab3,
+.img3,
+.img4 {
+  opacity: 0;
+}
+
+.Logo {
+  opacity: 0;
+  z-index: 2;
+}
+
+.figure {
+  position: absolute;
+  top: 245px;
+  left: 270px;
+  opacity: 0;
+  z-index: 3;
+}
+.Burger {
+  position: absolute;
+  right: 70px;
+  bottom: 260px;
+  opacity: 0;
+  z-index: 3;
+}
+.b2 {
+  right: 40px;
+  bottom: 250px;
+}
+.headline {
+  position: absolute;
+  top: 120px;
+  left: 0;
+  z-index: 3;
+}
+.bb-text {
+  position: absolute;
+  opacity: 0;
+  z-index: 3;
+}
+.bb-image {
+  top: 190px;
+  left: 0px;
+}
+.text-image {
+  top: 370px;
+  left: 20px;
+}
+.text-end {
+  position: absolute;
+  opacity: 0;
+  left: 0;
+  top: 0;
+  z-index: 4;
+}
+@keyframes SHOW {
+  0% {
+    opacity: 0;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes HIDE {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0;
+  }
+}
+@keyframes showArrow {
+  0% {
+    transform: translate(-40px);
+    opacity: 0.2;
+  }
+  100% {
+    transform: translate(20px, 0);
+    opacity: 1;
+  }
+}
+@keyframes BurgerShow {
+  0% {
+    opacity: 0.8;
+    transform: translate(20px, 15px);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(0, 0);
+  }
+}
+@keyframes showTextStop {
+  0% {
+    opacity: 0;
+    transform: translate(0, 100px) scale(0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+  }
+}
+@keyframes showText {
+  0% {
+    opacity: 0;
+    transform: translate(0, 100px) scale(0);
+  }
+  10% {
+    opacity: 1;
+  }
+  25% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+  60% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+  85% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(0, 100px) scale(0);
+  }
+}
+@keyframes showBB {
+  0% {
+    opacity: 0;
+    transform: translate(100px, 50px) scale(0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+  }
+}
+
+@keyframes BBpopUp {
+  0% {
+    opacity: 1;
+    transform: scale(1.3);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes BurgerPopUp {
+  0% {
+    opacity: 0.8;
+    transform: translate(0, -10px) scale(1);
+  }
+  50% {
+    transform: translate(0, -15px) scale(1.2);
+    opacity: 0.3;
+  }
+  100% {
+    transform: translate(0, -15px) scale(1.21);
+    opacity: 0;
+  }
+}
+@keyframes ArrowsHide {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(300px);
+    opacity: 0;
+  }
+}
+@keyframes slidePop {
+  0% {
+    opacity: 0;
+    transform: translateX(150px);
+  }
+  10% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  30% {
+    transform: translateX(0);
+  }
+  40% {
+    transform: translateX(0) scale(0.97);
+  }
+  50% {
+    transform: translateX(0) scale(1);
+  }
+  60% {
+    transform: scale(1);
+  }
+  70% {
+    transform: translateX(0) scale(0.97);
+  }
+  80% {
+    transform: translateX(0) scale(1);
+  }
+  100% {
+    transform: translateX(0) scale(1);
+    opacity: 1;
+  }
+}
+@keyframes grow {
+  0% {
+    transform-origin: 100% 50%;
+    transform: scale(0);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform-origin: 100% 50%;
+    transform: scale(1);
+    opacity: 1;
+  }
+}
